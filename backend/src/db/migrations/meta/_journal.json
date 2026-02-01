@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1769947390806,
+      "tag": "0000_large_meltdown",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1769948608161,
+      "tag": "0001_free_next_avengers",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1769951252001,
+      "tag": "0002_wonderful_the_fury",
+      "breakpoints": true
+    }
+  ]
+}
